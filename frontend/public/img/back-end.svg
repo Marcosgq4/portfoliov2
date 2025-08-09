@@ -1,0 +1,6 @@
+<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg">
+  <rect width="60" height="60" fill="#212121"/>
+  <rect x="10" y="10" width="40" height="40" fill="white"/>
+  <circle cx="30" cy="30" r="10" fill="#212121"/>
+  <text x="30" y="8" font-family="Arial" font-size="8" fill="white" text-anchor="middle">Backend</text>
+</svg>

@@ -1,0 +1,5 @@
+﻿<svg width="400" height="280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" fill="#e1e1e1"/>
+  <text x="200" y="140" font-family="Arial" font-size="24" fill="#666" text-anchor="middle">Project Title</text>
+  <text x="200" y="170" font-family="Arial" font-size="14" fill="#666" text-anchor="middle">Coming Soon</text>
+</svg>
